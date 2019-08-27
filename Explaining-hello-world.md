@@ -1,8 +1,4 @@
-This page will show you how to make a simple game using Noa.
-
-First follow the steps [here](https://github.com/andyhall/noa-examples#usage) and continue reading when you are done.
-
-Next let's look through all the code in the `hello-world` example, and explain what each line does.
+Let's look through all the code in the `hello-world` example, and explain what each line does.
 
 ```js
 'use-strict'
