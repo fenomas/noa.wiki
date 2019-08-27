@@ -65,7 +65,7 @@ Registers the materials used by the blocks. The first argument is the name of th
 var dirtID = noa.registry.registerBlock(1, { material: 'dirt' })
 var grassID = noa.registry.registerBlock(2, { material: 'grass' })
 ```
-Next we register the blocks. These functions return the block ID so they are stored into a variable. The first argument is the block ID (0 is taken by nothing) and the second is a object which references the material. Another thing you can put in the object is whether the block is opaque or not using: `opaque: boolean`.
+Next we register the blocks. These functions return the block ID so they are stored into a variable. The first argument is the block ID (0 is taken by air) and the second is a object which references the material. Another thing you can put in the object is whether the block is opaque or not using: `opaque: boolean`.
 
 ```js
 function getVoxelID(x, y, z) {
