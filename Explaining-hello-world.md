@@ -1,4 +1,4 @@
-Let's look through all the code in the `hello-world` example, and explain what each line does.
+Let's look through all the code in the [`hello-world` example](https://andyhall.github.io/noa-examples/hello-world/), and explain what each line does.
 
 ```js
 'use-strict'
